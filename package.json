@@ -1,0 +1,8 @@
+{
+  "name": "proactive-signal",
+  "private": true,
+  "scripts": {
+    "test": "esbuild test/flow.test.ts --bundle --platform=node --alias:@bubblelab/bubble-core=./test/bubble-core.stub.ts --outfile=dist/flow.test.js --log-level=warning && node --test dist/flow.test.js"
+  },
+  "devDependencies": { "esbuild": "^0.25.0", "zod": "^3.23.0" }
+}
