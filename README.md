@@ -4,7 +4,7 @@
 
 ## The Problem
 
-- Recent nationwide floods have caused billions of dollars in damage, with agriculture among the hardest-hit sectors.
+- Recent floods in Nigeria have caused severe damage, with agriculture among the sectors affected.
 - Nigeria has tens of millions of smallholder farmers, yet most lack timely, location-specific weather and climate information.
 - Climate change is disrupting familiar seasons, making traditional planting and harvesting knowledge increasingly unreliable.
 - Many farmers do not use smartphones, but most have basic or feature phones that can receive SMS.
